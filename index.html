@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Lost & Found</h1>
+        <p>Find what you lost. Return what you found.</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Welcome to Campus Lost & Found Portal</h2>
+            <p>Report lost items and help others find their belongings.</p>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <h3 id="lostCount">0</h3>
+                <p>Lost Items</p>
+            </div>
+            <div class="card">
+                <h3 id="foundCount">0</h3>
+                <p>Found Items</p>
+            </div>
+            <div class="card">
+                <h3 id="returnedCount">0</h3>
+                <p>Returned Items</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Report an Item</h2>
+
+            <form id="itemForm">
+                <input type="text" id="itemName"
+                    placeholder="Enter item name" required>
+
+                <select id="itemType" required>
+                    <option value="">Select type</option>
+                    <option value="Lost">Lost</option>
+                    <option value="Found">Found</option>
+                </select>
+
+                <input type="text" id="itemLocation"
+                    placeholder="Location" required>
+
+                <button type="submit">Submit Item</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Recent Reports</h2>
+            <div id="itemList"></div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
